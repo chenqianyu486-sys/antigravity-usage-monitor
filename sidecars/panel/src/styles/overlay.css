@@ -15,7 +15,7 @@
   -webkit-app-region: no-drag;
   pointer-events: auto;
   user-select: none;
-  font-family: "Google Sans Flex", "Google Sans", system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 450;
   font-stretch: 100%;
@@ -49,7 +49,9 @@
 :host(.wm-capsule-host[data-dock="composer"]) .wm-multi-btn,
 :host(.wm-capsule-host[data-dock="composer"]) .wm-capsule-btn {
   height: 26px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  border: none;
 }
 
 :host(.wm-capsule-host[data-dock="composer"]) .wm-multi-btn {
@@ -129,12 +131,12 @@
 }
 
 .wm-multi-btn:hover {
-  background: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  background: var(--surface-hover);
   color: var(--text-primary);
 }
 
 .wm-multi-btn.is-open {
-  background: color-mix(in srgb, var(--text-primary) 11%, transparent);
+  background: var(--surface-active);
   color: var(--text-primary);
 }
 
@@ -201,12 +203,12 @@
 }
 
 .wm-capsule-btn:hover {
-  background: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  background: var(--surface-hover);
   color: var(--text-primary);
 }
 
 .wm-capsule-btn.is-open {
-  background: color-mix(in srgb, var(--text-primary) 11%, transparent);
+  background: var(--surface-active);
   color: var(--text-primary);
 }
 
@@ -435,12 +437,12 @@
   justify-content: center;
   gap: 3px;
   height: 20px;
-  padding: 0 6px 0 5px;
+  padding: 0 5px;
   margin: 0;
-  background: color-mix(in srgb, var(--accent-primary) 10%, transparent);
+  background: transparent;
   color: var(--accent-primary);
-  border: 1px solid color-mix(in srgb, var(--accent-primary) 24%, transparent);
-  border-radius: var(--radius-pill);
+  border: none;
+  border-radius: var(--radius-xs);
   font-family: inherit;
   font-size: 11px;
   font-weight: 500;
@@ -607,8 +609,8 @@
   flex-direction: column;
   background: var(--surface-bg);
   color: var(--text-primary);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-overlay);
   box-shadow: var(--shadow-overlay);
   pointer-events: auto;
   overflow: hidden;
@@ -630,14 +632,14 @@
   left: 12px;
   width: min(calc(522px * var(--ui-panel-scale, 1)), calc(100vw - 24px));
   max-height: calc(100vh - 54px);
-  padding: var(--space-3) var(--space-4);
+  padding: 10px 14px;
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
   background: var(--surface-bg);
   color: var(--text-primary);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-overlay);
   box-shadow: var(--shadow-overlay);
   pointer-events: none;
   overflow: hidden;
@@ -660,8 +662,8 @@
   gap: 0;
   background: var(--surface-bg);
   color: var(--text-primary);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-overlay);
   box-shadow: var(--shadow-overlay);
   pointer-events: auto;
   overflow-x: hidden;

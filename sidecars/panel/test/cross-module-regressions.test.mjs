@@ -986,7 +986,7 @@ test('post-compaction context preserves static channels + checkpoint summary, ca
   assert.match(stylesCss, /\.pill-tab\s*\{[^}]*min-width:\s*0;/s);
   assert.match(stylesCss, /@container\s*\(max-width:\s*30em\)\s*\{[\s\S]*?\.pill-tab-badge\s*\{\s*display:\s*none\s*!important;/);
   assert.doesNotMatch(stylesCss, /\.structure-preview-canvas[^{]*\{[^}]*zoom:/, 'Structure preview must stay 1:1 without zoom distortion');
-  assert.match(stylesCss, /\.preview-capsule-bar\s*\{[^}]*"Google Sans Flex"/s);
+  assert.match(stylesCss, /\.preview-capsule-bar\s*\{[^}]*font-family:\s*var\(--font-sans\);/s);
 });
 
 test('P0 audit fixes: main/bridge-daemon import isolation, standalone lsAddr, dual-window stepRevision LRU, CORTEX_STEP_TYPE_FIND, preview i18n, and header render purity', async () => {

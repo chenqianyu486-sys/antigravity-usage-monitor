@@ -241,24 +241,24 @@
 .steps-inline-model-select .select-trigger {
   min-height: calc(25px * var(--ui-font-scale, 1));
   height: auto;
-  padding: 2px 10px;
+  padding: 2px 6px;
   gap: 6px;
   min-width: 0;
   overflow: hidden;
   font-size: var(--fs-md);
   border: none;
-  border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--text-primary) 7.5%, var(--surface-panel));
+  border-radius: var(--radius-sm);
+  background: transparent;
 }
 
 .steps-inline-scope-select .select-trigger:hover,
 .steps-inline-model-select .select-trigger:hover {
-  background: color-mix(in srgb, var(--text-primary) 11.5%, var(--surface-panel));
+  background: var(--surface-hover);
 }
 
 .steps-inline-scope-select.is-open .select-trigger,
 .steps-inline-model-select.is-open .select-trigger {
-  background: color-mix(in srgb, var(--text-primary) 14%, var(--surface-panel));
+  background: var(--surface-subtle);
 }
 
 /* --- 2.5 极简对话轮次导轨与起点圆点 (Minimalist Turn Rail & Prompt Preview) --- */
@@ -455,14 +455,14 @@
   align-items: center;
   vertical-align: middle;
   margin-left: 4px;
-  padding: 0 3.5px;
+  padding: 0 4px;
   font-size: var(--fs-2xs);
   font-weight: 600;
   line-height: 1.35;
-  border-radius: 3px;
+  border-radius: var(--radius-xs);
   color: var(--metric-warn);
   background: var(--metric-warn-soft);
-  border: 1px solid color-mix(in srgb, var(--metric-warn) 34%, transparent);
+  border: none;
   cursor: help;
   white-space: nowrap;
   flex-shrink: 0;
@@ -471,7 +471,6 @@
 .step-anomaly-tag.is-danger {
   color: var(--metric-danger);
   background: var(--metric-danger-soft);
-  border-color: color-mix(in srgb, var(--metric-danger) 36%, transparent);
 }
 
 .step-anomaly-tag[hidden] {
@@ -724,7 +723,7 @@
   font-size: var(--fs-2xs);
   font-weight: 500;
   line-height: 1.35;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-xs);
   border: none;
   color: var(--text-secondary);
   background: color-mix(in srgb, var(--text-primary) 6%, transparent);
@@ -766,10 +765,10 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  padding: var(--space-3) var(--space-4);
-  background: var(--surface-panel);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-xs);
+  padding: 6px 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
 }
 
 .sstep-card-head {
@@ -818,22 +817,22 @@
 .sstep-fit-model-select .select-trigger {
   min-height: calc(24px * var(--ui-font-scale, 1));
   height: auto;
-  padding: 2px 10px;
+  padding: 2px 6px;
   gap: 6px;
   min-width: 0;
   overflow: hidden;
   font-size: var(--fs-sm);
   border: none;
-  border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--text-primary) 7.5%, var(--surface-panel));
+  border-radius: var(--radius-sm);
+  background: transparent;
 }
 
 .sstep-fit-model-select .select-trigger:hover {
-  background: color-mix(in srgb, var(--text-primary) 11.5%, var(--surface-panel));
+  background: var(--surface-hover);
 }
 
 .sstep-fit-model-select.is-open .select-trigger {
-  background: color-mix(in srgb, var(--text-primary) 14%, var(--surface-panel));
+  background: var(--surface-subtle);
 }
 
 .sstep-chart-wrap {

@@ -261,19 +261,24 @@ test('applyAppearanceToRoot and SettingsGeneralTab toggle data-modern-ui + data-
   assert.equal(savedPatches.length, 1);
   assert.equal(savedPatches[0].modernUi, true);
 
-  // 3. Built styles.css contains modern-ui borderless, sliding glider, and crisp pure-white light-mode rules
+  // 3. Built styles.css contains native host-following modern-ui rules, hairline editorial layout, and zero hardcoded blue-gray overrides
   const builtStyles = fs.readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
   assert.match(builtStyles, /\[data-modern-ui="true"\]\s+\.panel/);
   assert.match(builtStyles, /\[data-modern-ui="true"\]\[data-color-scheme="light"\]/);
-  assert.match(builtStyles, /--modern-surface-card:\s*#ffffff;/);
-  assert.match(builtStyles, /--modern-glider-bg:\s*#ffffff;/);
+  assert.match(builtStyles, /--modern-surface-card:\s*var\(--card,\s*var\(--surface-panel\)\);/);
+  assert.match(builtStyles, /--modern-glider-bg:\s*var\(--card,\s*var\(--surface-panel\)\);/);
+  assert.match(builtStyles, /\[data-modern-ui="true"\]\s+\.panel,\s*\[data-modern-ui="true"\]\s+\.session-header\s*\{[^}]*background:\s*transparent;/s);
+  assert.match(builtStyles, /\[data-modern-ui="true"\]\s+\.pill-glider\s*\{[^}]*height:\s*2px;/s);
+  const modernUiSection = builtStyles.slice(builtStyles.indexOf('/* --- src/styles/modern-ui.css --- */'));
+  assert.doesNotMatch(modernUiSection, /hsl\(216\s+/);
+  assert.doesNotMatch(modernUiSection, /hsl\(220\s+14%/);
   assert.match(
     builtStyles,
-    /--text-secondary:\s*color-mix\(in srgb,\s*var\(--text-primary\)\s*80%,\s*transparent\);/
+    /--text-secondary:\s*var\(--muted-foreground,\s*color-mix\(in srgb,\s*var\(--text-primary\)\s*72%,\s*transparent\)\);/
   );
   assert.match(
     builtStyles,
-    /--text-muted:\s*color-mix\(in srgb,\s*var\(--text-primary\)\s*62%,\s*transparent\);/
+    /--text-muted:\s*color-mix\(in srgb,\s*var\(--text-secondary\)\s*78%,\s*transparent\);/
   );
   assert.match(
     builtStyles,
@@ -2480,6 +2485,18 @@ test('Host typography parity: Sidebar mirrors bridged host fonts in native mode 
   });
   assert.match(css, /--host-font-sans:system-ui/);
   assert.match(css, /--host-font-mono:'Google Sans Code'/);
+
+  // 1b) --editor-font-family maps to --host-font-mono when --font-mono is omitted, and capsule host uses var(--font-sans)
+  const editorMonoCss = buildHostThemeFallbackCss({
+    colorScheme: 'light',
+    vars: {
+      '--background': '#F9F9F9',
+      '--editor-font-family': hostMono,
+    },
+  });
+  assert.match(editorMonoCss, /--host-font-mono:'Google Sans Code'/);
+  const builtOverlayCss = fs.readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
+  assert.match(builtOverlayCss, /:host\(\.wm-capsule-host\)\s*\{[^}]*font-family:\s*var\(--font-sans\);/s);
 
   // 2) Sidebar native mode (/preload.js sets inline colors only, no inline font vars):
   //    - captureNativeHostThemeSnapshot must NOT capture our own tokens.css computed --font-sans/--font-mono

@@ -7750,8 +7750,13 @@ test('WindowOverlayShell mirrors host --font-sans and --font-mono onto portalHos
     assert.equal(portalHost.style.getPropertyValue('--font-mono'), hostMono);
     assert.equal(
       capsuleHost?.style?.getPropertyValue?.('--font-sans') || '',
-      '',
-      'capsuleHost retains its own titlebar typography isolation'
+      hostSans,
+      'capsuleHost mirrors host --font-sans for native titlebar typography'
+    );
+    assert.equal(
+      capsuleHost?.style?.getPropertyValue?.('--font-mono') || '',
+      hostMono,
+      'capsuleHost mirrors host --font-mono'
     );
   } finally {
     ov?.dispose?.();

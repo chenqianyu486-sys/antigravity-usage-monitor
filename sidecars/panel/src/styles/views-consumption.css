@@ -32,21 +32,21 @@
   width: auto;
   min-height: calc(20px * var(--ui-font-scale, 1));
   height: auto;
-  padding: 1px 7px;
+  padding: 2px 6px;
   gap: 4px;
   font-size: var(--fs-sm);
   line-height: 1.25;
   border: none;
-  border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--text-primary) 7.5%, var(--surface-panel));
+  border-radius: var(--radius-sm);
+  background: transparent;
 }
 
 .cons-cycle-pool-select .select-trigger:hover {
-  background: color-mix(in srgb, var(--text-primary) 11.5%, var(--surface-panel));
+  background: var(--surface-hover);
 }
 
 .cons-cycle-pool-select.is-open .select-trigger {
-  background: color-mix(in srgb, var(--text-primary) 14%, var(--surface-panel));
+  background: var(--surface-subtle);
 }
 
 .cons-cycle-pool-select .select-trigger .svg-icon {
@@ -279,13 +279,13 @@
   justify-content: center;
   min-height: calc(20px * var(--ui-font-scale, 1));
   line-height: 1.2;
-  padding: 1px 6px;
+  padding: 0;
   font-size: var(--fs-base);
   font-weight: 600;
   color: var(--metric-ok);
-  background: color-mix(in srgb, var(--metric-ok) 11%, transparent);
+  background: transparent;
   border: none;
-  border-radius: var(--radius-xs);
+  border-radius: 0;
   box-sizing: border-box;
 }
 
@@ -452,8 +452,8 @@
   font-weight: 600;
   padding: 1px 6px;
   color: var(--text-primary);
-  background: color-mix(in srgb, var(--ctx-cached) 16%, var(--surface-panel));
-  border: 1px solid color-mix(in srgb, var(--ctx-cached) 30%, var(--border-hairline));
+  background: color-mix(in srgb, var(--surface-panel) 86%, var(--ctx-cached) 14%);
+  border: none;
   border-radius: var(--radius-xs);
   pointer-events: none;
   white-space: nowrap;
@@ -956,11 +956,11 @@
   display: inline-flex;
   align-items: center;
   margin-left: 6px;
-  padding: 0 5px;
+  padding: 0 2px;
   height: 16px;
   border-radius: var(--radius-xs);
-  background: var(--surface-subtle);
-  border: 1px solid var(--border-hairline);
+  background: transparent;
+  border: none;
   color: var(--text-muted);
   font-size: var(--fs-2xs);
   font-weight: 500;
@@ -974,9 +974,9 @@
 
 [data-modern-ui="true"] .cons-ws-sessions-tag {
   border: none;
-  border-radius: var(--radius-pill);
-  background: var(--modern-surface-subtle);
-  padding: 0 7px;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  padding: 0 2px;
 }
 
 .cons-item-foot {
