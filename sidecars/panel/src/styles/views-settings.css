@@ -338,7 +338,7 @@
 .preview-capsule-bar.is-composer .wm-multi-btn,
 .preview-capsule-bar.is-composer .wm-capsule-btn {
   height: 26px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: transparent;
   border: none;
 }

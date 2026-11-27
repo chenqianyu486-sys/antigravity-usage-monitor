@@ -12,7 +12,7 @@
 :root[data-modern-ui="true"],
 :host([data-modern-ui="true"]),
 [data-modern-ui="true"] {
-  --radius-overlay: 10px;
+  --radius-overlay: 12px;
   --radius-md: 7px;
   --radius-sm: 5px;
   --radius-xs: 3px;

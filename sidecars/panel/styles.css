@@ -7,7 +7,7 @@
 
   
   --radius-pill: 999px;
-  --radius-overlay: 10px;
+  --radius-overlay: 12px;
   --radius-md: 7px;
   --radius-sm: 5px;
   --radius-xs: 3px;
@@ -79,42 +79,42 @@
   --accent-primary-soft: color-mix(in srgb, var(--accent-primary) 13%, transparent);
   --accent-primary-border: color-mix(in srgb, var(--accent-primary) 38%, var(--border-hairline));
 
-  --metric-speed: hsl(14 76% 52%);
-  --metric-speed-soft: color-mix(in srgb, var(--metric-speed) 14%, transparent);
+  --metric-speed: var(--text-primary);
+  --metric-speed-soft: color-mix(in srgb, var(--text-primary) 8%, transparent);
 
-  --metric-ok: hsl(145 64% 41%);
-  --metric-ok-soft: color-mix(in srgb, var(--metric-ok) 14%, transparent);
+  --metric-ok: color-mix(in srgb, var(--accent-primary) 72%, var(--text-primary));
+  --metric-ok-soft: color-mix(in srgb, var(--accent-primary) 10%, transparent);
 
-  --metric-info: hsl(197 82% 46%);
-  --metric-info-soft: color-mix(in srgb, var(--metric-info) 14%, transparent);
+  --metric-info: var(--text-secondary);
+  --metric-info-soft: color-mix(in srgb, var(--text-primary) 7%, transparent);
 
-  --metric-warn: hsl(35 88% 47%);
-  --metric-warn-soft: color-mix(in srgb, var(--metric-warn) 15%, transparent);
+  --metric-warn: color-mix(in srgb, hsl(36 52% 46%) 76%, var(--text-primary));
+  --metric-warn-soft: color-mix(in srgb, var(--metric-warn) 10%, transparent);
 
-  --metric-danger: hsl(4 78% 55%);
-  --metric-danger-soft: color-mix(in srgb, var(--metric-danger) 14%, transparent);
+  --metric-danger: color-mix(in srgb, var(--error, var(--destructive, hsl(4 56% 52%))) 84%, var(--text-primary));
+  --metric-danger-soft: color-mix(in srgb, var(--metric-danger) 10%, transparent);
 
-  --quota-reserved: hsl(262 76% 58%);
-  --quota-reserved-soft: color-mix(in srgb, var(--quota-reserved) 13%, transparent);
-  --quota-reserved-border: color-mix(in srgb, var(--quota-reserved) 34%, transparent);
-
-  
-  --ctx-assistant: hsl(215 62% 52%);
-  --ctx-tool-results: hsl(172 68% 40%);
-  --ctx-user-input: hsl(256 76% 62%);
-  --ctx-subagent-msg: hsl(286 64% 58%);
-  --ctx-checkpoint: hsl(42 90% 49%);
-  --ctx-system-tools: hsl(24 86% 52%);
-  --ctx-mcp-tools: hsl(336 78% 58%);
-  --ctx-skills: hsl(150 60% 41%);
-  --ctx-system-prompt: hsl(214 26% 54%);
-  --ctx-user-rules: hsl(352 78% 56%);
+  --quota-reserved: color-mix(in srgb, var(--accent-primary) 52%, var(--text-secondary));
+  --quota-reserved-soft: color-mix(in srgb, var(--accent-primary) 10%, transparent);
+  --quota-reserved-border: color-mix(in srgb, var(--accent-primary) 26%, transparent);
 
   
-  --ctx-cached: hsl(217 82% 51%);
-  --ctx-input: hsl(22 86% 50%);
-  --ctx-thinking: hsl(145 64% 38%);
-  --ctx-output: hsl(190 80% 38%);
+  --ctx-assistant: color-mix(in srgb, var(--accent-primary) 88%, var(--surface-panel));
+  --ctx-tool-results: color-mix(in srgb, var(--accent-primary) 64%, var(--surface-panel));
+  --ctx-user-input: color-mix(in srgb, var(--accent-primary) 46%, var(--text-primary) 30%);
+  --ctx-subagent-msg: color-mix(in srgb, var(--accent-primary) 40%, var(--surface-panel));
+  --ctx-checkpoint: color-mix(in srgb, var(--accent-primary) 26%, var(--text-secondary));
+  --ctx-system-tools: color-mix(in srgb, var(--text-primary) 56%, var(--surface-panel));
+  --ctx-mcp-tools: color-mix(in srgb, var(--text-primary) 44%, var(--surface-panel));
+  --ctx-skills: color-mix(in srgb, var(--text-primary) 34%, var(--surface-panel));
+  --ctx-system-prompt: color-mix(in srgb, var(--text-primary) 24%, var(--surface-panel));
+  --ctx-user-rules: color-mix(in srgb, var(--text-primary) 16%, var(--surface-panel));
+
+  
+  --ctx-cached: var(--accent-primary);
+  --ctx-input: color-mix(in srgb, var(--accent-primary) 58%, var(--text-primary) 30%);
+  --ctx-thinking: color-mix(in srgb, var(--text-primary) 28%, var(--surface-panel));
+  --ctx-output: color-mix(in srgb, var(--text-primary) 50%, var(--surface-panel));
 
   
   --shadow-card: 0 1px 2px rgb(0 0 0 / 0.025);
@@ -140,17 +140,6 @@
   --shadow-card: none;
   --shadow-popover: 0 6px 18px rgb(0 0 0 / 0.28), 0 1px 4px rgb(0 0 0 / 0.18);
   --shadow-overlay: 0 10px 28px rgb(0 0 0 / 0.34), 0 2px 8px rgb(0 0 0 / 0.20);
-  --quota-reserved: hsl(264 86% 72%);
-  --ctx-assistant: hsl(216 30% 58%);
-  --ctx-tool-results: hsl(168 72% 54%);
-  --ctx-user-input: hsl(258 86% 73%);
-  --ctx-subagent-msg: hsl(288 72% 70%);
-  --ctx-checkpoint: hsl(43 94% 58%);
-  --ctx-system-tools: hsl(24 90% 62%);
-  --ctx-mcp-tools: hsl(338 82% 69%);
-  --ctx-skills: hsl(150 64% 55%);
-  --ctx-system-prompt: hsl(214 28% 68%);
-  --ctx-user-rules: hsl(354 82% 66%);
 }
 
 :root[data-font-scale="sm"],
@@ -510,7 +499,7 @@ html[data-standalone="true"] .app-shell {
   border-radius: var(--radius-xs);
   border: none;
   background: transparent;
-  color: var(--metric-ok);
+  color: var(--text-secondary);
 }
 
 .status-tag::before {
@@ -523,13 +512,13 @@ html[data-standalone="true"] .app-shell {
 }
 
 .status-tag.state-running {
-  color: var(--metric-speed);
+  color: var(--accent-primary);
   background: transparent;
   border: none;
 }
 
 .status-tag.state-synced {
-  color: var(--accent-primary);
+  color: var(--text-secondary);
   background: transparent;
   border: none;
 }
@@ -2969,18 +2958,18 @@ html[data-standalone="true"] .app-shell {
 }
 
 .agent-badge.badge-sub-1 {
-  color: var(--ctx-mcp-tools);
-  background: color-mix(in srgb, var(--ctx-mcp-tools) 10%, transparent);
+  color: var(--text-primary);
+  background: color-mix(in srgb, var(--text-primary) 7%, transparent);
 }
 
 .agent-badge.badge-sub-2 {
-  color: var(--metric-speed);
-  background: color-mix(in srgb, var(--metric-speed) 10%, transparent);
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
 }
 
 .agent-badge.badge-sub-3 {
-  color: var(--metric-ok);
-  background: color-mix(in srgb, var(--metric-ok) 10%, transparent);
+  color: var(--text-secondary);
+  background: color-mix(in srgb, var(--text-primary) 5%, transparent);
 }
 
 @media (max-width: 390px) {
@@ -3264,7 +3253,7 @@ html[data-standalone="true"] .app-shell {
   padding: 0;
   font-size: var(--fs-base);
   font-weight: 600;
-  color: var(--metric-ok);
+  color: var(--text-secondary);
   background: transparent;
   border: none;
   border-radius: 0;
@@ -6151,7 +6140,7 @@ html[data-standalone="true"] .app-shell {
 .preview-capsule-bar.is-composer .wm-multi-btn,
 .preview-capsule-bar.is-composer .wm-capsule-btn {
   height: 26px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: transparent;
   border: none;
 }
@@ -8478,17 +8467,17 @@ html[data-standalone="true"] .app-shell {
 :host(.wm-capsule-host[data-dock="composer"]) .wm-multi-btn,
 :host(.wm-capsule-host[data-dock="composer"]) .wm-capsule-btn {
   height: 26px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: transparent;
   border: none;
 }
 
 :host(.wm-capsule-host[data-dock="composer"]) .wm-multi-btn {
-  padding: 0 7px;
+  padding: 0 9px;
 }
 
 :host(.wm-capsule-host[data-dock="composer"]) .wm-capsule-btn {
-  padding: 0 8px;
+  padding: 0 10px;
 }
 
 :host(.wm-capsule-host[data-dock="ide-titlebar"]) {
@@ -8528,14 +8517,14 @@ html[data-standalone="true"] .app-shell {
   align-items: center;
   gap: 6px;
   height: 28px;
-  padding: 0 8px;
+  padding: 0 10px;
   margin: 0;
   background: transparent;
   color: var(--text-secondary);
   border: none;
   outline: none;
   box-shadow: none;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   font-family: inherit;
   font-size: 12px;
   font-weight: 450;
@@ -8607,14 +8596,14 @@ html[data-standalone="true"] .app-shell {
   align-items: center;
   gap: 8px;
   height: 28px;
-  padding: 0 9px;
+  padding: 0 12px;
   margin: 0;
   background: transparent;
   color: var(--text-secondary);
   border: none;
   outline: none;
   box-shadow: none;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   font-family: inherit;
   font-size: 12px;
   font-weight: 450;
@@ -8691,7 +8680,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .wm-ring-fill.is-quota {
-  stroke: var(--metric-ok);
+  stroke: var(--accent-primary);
 }
 
 .wm-ring-fill.is-empty {
@@ -8807,13 +8796,13 @@ html[data-standalone="true"] .app-shell {
 
 .wm-cap-slot.tone-good,
 .wm-cap-slot.tone-good .wm-slot-text {
-  color: var(--metric-ok);
+  color: var(--text-primary);
   font-weight: 500;
 }
 
 .wm-cap-slot.tone-info,
 .wm-cap-slot.tone-info .wm-slot-text {
-  color: var(--metric-info);
+  color: var(--text-primary);
   font-weight: 500;
 }
 
@@ -8855,12 +8844,12 @@ html[data-standalone="true"] .app-shell {
   justify-content: center;
   gap: 3px;
   height: 20px;
-  padding: 0 5px;
+  padding: 0 7px;
   margin: 0;
   background: transparent;
   color: var(--accent-primary);
   border: none;
-  border-radius: var(--radius-xs);
+  border-radius: var(--radius-pill);
   font-family: inherit;
   font-size: 11px;
   font-weight: 500;
@@ -9270,7 +9259,7 @@ html[data-standalone="true"] .app-shell {
 :root[data-modern-ui="true"],
 :host([data-modern-ui="true"]),
 [data-modern-ui="true"] {
-  --radius-overlay: 10px;
+  --radius-overlay: 12px;
   --radius-md: 7px;
   --radius-sm: 5px;
   --radius-xs: 3px;

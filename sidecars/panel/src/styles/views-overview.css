@@ -1185,18 +1185,18 @@
 }
 
 .agent-badge.badge-sub-1 {
-  color: var(--ctx-mcp-tools);
-  background: color-mix(in srgb, var(--ctx-mcp-tools) 10%, transparent);
+  color: var(--text-primary);
+  background: color-mix(in srgb, var(--text-primary) 7%, transparent);
 }
 
 .agent-badge.badge-sub-2 {
-  color: var(--metric-speed);
-  background: color-mix(in srgb, var(--metric-speed) 10%, transparent);
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
 }
 
 .agent-badge.badge-sub-3 {
-  color: var(--metric-ok);
-  background: color-mix(in srgb, var(--metric-ok) 10%, transparent);
+  color: var(--text-secondary);
+  background: color-mix(in srgb, var(--text-primary) 5%, transparent);
 }
 
 @media (max-width: 390px) {

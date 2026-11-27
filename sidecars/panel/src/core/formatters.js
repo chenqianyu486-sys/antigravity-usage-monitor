@@ -1404,26 +1404,26 @@ export function formatLiveActivityDetail(act) {
  * 每项为 `[hue, saturationPct, lightnessPct]`。
  */
 const PERCEPTUAL_MODEL_COLOR_RING = [
-  [217, 82, 53], // Royal Blue
-  [14, 80, 52], // Coral / Vermilion
-  [162, 74, 41], // Teal / Jade
-  [272, 74, 58], // Vivid Violet
-  [36, 88, 47], // Rich Amber
-  [336, 78, 53], // Rose / Raspberry
-  [193, 84, 43], // Cerulean / Cyan
-  [138, 66, 41], // Emerald Green
-  [246, 74, 60], // Indigo
-  [25, 86, 50], // Tangerine Orange
-  [306, 70, 52], // Magenta / Orchid
-  [177, 76, 39], // Deep Seafoam
-  [355, 76, 54], // Crimson Red
-  [205, 80, 48], // Ocean Blue
-  [45, 88, 44], // Warm Gold
-  [288, 68, 55], // Amethyst Purple
-  [102, 60, 42], // Leaf Green
-  [230, 76, 57], // Cobalt Blue
-  [322, 74, 51], // Berry Pink
-  [185, 72, 46], // Turquoise
+  [215, 28, 48], // Steel Blue
+  [216, 14, 42], // Slate Graphite
+  [210, 22, 54], // Cool Mist Blue
+  [225, 20, 48], // Muted Indigo
+  [200, 22, 44], // Deep Slate Cyan
+  [215, 10, 56], // Pewter Gray
+  [220, 26, 56], // Soft Sky Slate
+  [190, 18, 46], // Muted Sage Slate
+  [235, 18, 52], // Soft Periwinkle
+  [210, 12, 38], // Charcoal Slate
+  [205, 26, 42], // Deep Cobalt Slate
+  [175, 16, 44], // Mineral Teal
+  [245, 16, 54], // Muted Lavender Gray
+  [215, 24, 60], // Pale Steel
+  [35, 20, 48],  // Warm Taupe
+  [222, 18, 40], // Dark Slate
+  [160, 14, 48], // Cool Ash Sage
+  [202, 28, 50], // Crisp Slate Blue
+  [260, 14, 52], // Neutral Plum Gray
+  [212, 16, 50], // Neutral Slate
 ];
 
 /**

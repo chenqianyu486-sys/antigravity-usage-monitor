@@ -49,17 +49,17 @@
 :host(.wm-capsule-host[data-dock="composer"]) .wm-multi-btn,
 :host(.wm-capsule-host[data-dock="composer"]) .wm-capsule-btn {
   height: 26px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: transparent;
   border: none;
 }
 
 :host(.wm-capsule-host[data-dock="composer"]) .wm-multi-btn {
-  padding: 0 7px;
+  padding: 0 9px;
 }
 
 :host(.wm-capsule-host[data-dock="composer"]) .wm-capsule-btn {
-  padding: 0 8px;
+  padding: 0 10px;
 }
 
 :host(.wm-capsule-host[data-dock="ide-titlebar"]) {
@@ -100,14 +100,14 @@
   align-items: center;
   gap: 6px;
   height: 28px;
-  padding: 0 8px;
+  padding: 0 10px;
   margin: 0;
   background: transparent;
   color: var(--text-secondary);
   border: none;
   outline: none;
   box-shadow: none;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   font-family: inherit;
   font-size: 12px;
   font-weight: 450;
@@ -179,14 +179,14 @@
   align-items: center;
   gap: 8px;
   height: 28px;
-  padding: 0 9px;
+  padding: 0 12px;
   margin: 0;
   background: transparent;
   color: var(--text-secondary);
   border: none;
   outline: none;
   box-shadow: none;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   font-family: inherit;
   font-size: 12px;
   font-weight: 450;
@@ -265,7 +265,7 @@
 }
 
 .wm-ring-fill.is-quota {
-  stroke: var(--metric-ok);
+  stroke: var(--accent-primary);
 }
 
 .wm-ring-fill.is-empty {
@@ -387,13 +387,13 @@
 
 .wm-cap-slot.tone-good,
 .wm-cap-slot.tone-good .wm-slot-text {
-  color: var(--metric-ok);
+  color: var(--text-primary);
   font-weight: 500;
 }
 
 .wm-cap-slot.tone-info,
 .wm-cap-slot.tone-info .wm-slot-text {
-  color: var(--metric-info);
+  color: var(--text-primary);
   font-weight: 500;
 }
 
@@ -437,12 +437,12 @@
   justify-content: center;
   gap: 3px;
   height: 20px;
-  padding: 0 5px;
+  padding: 0 7px;
   margin: 0;
   background: transparent;
   color: var(--accent-primary);
   border: none;
-  border-radius: var(--radius-xs);
+  border-radius: var(--radius-pill);
   font-family: inherit;
   font-size: 11px;
   font-weight: 500;
