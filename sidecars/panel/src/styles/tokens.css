@@ -81,45 +81,45 @@
       var(--vscode-textLink-foreground, var(--vscode-button-background, hsl(217 82% 51%)))
     )
   );
-  --accent-primary-soft: color-mix(in srgb, var(--accent-primary) 7%, transparent);
-  --accent-primary-border: color-mix(in srgb, var(--accent-primary) 24%, var(--border-hairline));
+  --accent-primary-soft: color-mix(in srgb, var(--accent-primary) 9%, transparent);
+  --accent-primary-border: color-mix(in srgb, var(--accent-primary) 28%, var(--border-hairline));
 
   --metric-speed: var(--text-primary);
   --metric-speed-soft: color-mix(in srgb, var(--text-primary) 8%, transparent);
 
-  --metric-ok: var(--text-primary);
-  --metric-ok-soft: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  --metric-ok: hsl(154 38% 43%);
+  --metric-ok-soft: color-mix(in srgb, var(--metric-ok) 10%, transparent);
 
-  --metric-info: var(--text-secondary);
-  --metric-info-soft: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  --metric-info: hsl(204 42% 48%);
+  --metric-info-soft: color-mix(in srgb, var(--metric-info) 10%, transparent);
 
-  --metric-warn: color-mix(in srgb, hsl(36 52% 46%) 76%, var(--text-primary));
-  --metric-warn-soft: color-mix(in srgb, var(--metric-warn) 10%, transparent);
+  --metric-warn: hsl(34 56% 48%);
+  --metric-warn-soft: color-mix(in srgb, var(--metric-warn) 11%, transparent);
 
-  --metric-danger: color-mix(in srgb, var(--error, var(--destructive, hsl(4 56% 52%))) 84%, var(--text-primary));
+  --metric-danger: var(--error, var(--destructive, hsl(4 56% 54%)));
   --metric-danger-soft: color-mix(in srgb, var(--metric-danger) 10%, transparent);
 
-  --quota-reserved: color-mix(in srgb, var(--text-primary) 34%, var(--surface-panel));
-  --quota-reserved-soft: color-mix(in srgb, var(--text-primary) 6%, transparent);
-  --quota-reserved-border: color-mix(in srgb, var(--text-primary) 16%, transparent);
+  --quota-reserved: hsl(256 36% 58%);
+  --quota-reserved-soft: color-mix(in srgb, var(--quota-reserved) 10%, transparent);
+  --quota-reserved-border: color-mix(in srgb, var(--quota-reserved) 26%, transparent);
 
-  /* Context Window 10-Channel Palette (Pure Monochrome Ink Luminance Steps) */
-  --ctx-assistant: color-mix(in srgb, var(--text-primary) 82%, var(--surface-panel));
-  --ctx-tool-results: color-mix(in srgb, var(--text-primary) 70%, var(--surface-panel));
-  --ctx-user-input: color-mix(in srgb, var(--text-primary) 60%, var(--surface-panel));
-  --ctx-subagent-msg: color-mix(in srgb, var(--text-primary) 51%, var(--surface-panel));
-  --ctx-checkpoint: color-mix(in srgb, var(--text-primary) 43%, var(--surface-panel));
-  --ctx-system-tools: color-mix(in srgb, var(--text-primary) 36%, var(--surface-panel));
-  --ctx-mcp-tools: color-mix(in srgb, var(--text-primary) 29%, var(--surface-panel));
-  --ctx-skills: color-mix(in srgb, var(--text-primary) 23%, var(--surface-panel));
-  --ctx-system-prompt: color-mix(in srgb, var(--text-primary) 17%, var(--surface-panel));
-  --ctx-user-rules: color-mix(in srgb, var(--text-primary) 12%, var(--surface-panel));
+  /* Context Window 10-Channel Palette (Harmonious Morandi Low-Saturation Palette) */
+  --ctx-assistant: color-mix(in srgb, var(--accent-primary) 82%, var(--surface-panel));
+  --ctx-tool-results: hsl(172 36% 45%);
+  --ctx-user-input: hsl(234 36% 58%);
+  --ctx-subagent-msg: hsl(268 32% 58%);
+  --ctx-checkpoint: hsl(38 48% 54%);
+  --ctx-system-tools: hsl(22 44% 55%);
+  --ctx-mcp-tools: hsl(342 36% 58%);
+  --ctx-skills: hsl(148 32% 46%);
+  --ctx-system-prompt: hsl(214 20% 54%);
+  --ctx-user-rules: hsl(6 38% 56%);
 
-  /* Legacy 4-Channel Palette (Pure Monochrome Ink Steps) */
-  --ctx-cached: color-mix(in srgb, var(--text-primary) 78%, var(--surface-panel));
-  --ctx-input: color-mix(in srgb, var(--text-primary) 56%, var(--surface-panel));
-  --ctx-thinking: color-mix(in srgb, var(--text-primary) 18%, var(--surface-panel));
-  --ctx-output: color-mix(in srgb, var(--text-primary) 36%, var(--surface-panel));
+  /* Legacy 4-Channel Palette (Restrained Distinct Tones) */
+  --ctx-cached: color-mix(in srgb, var(--accent-primary) 80%, var(--surface-panel));
+  --ctx-input: hsl(28 46% 54%);
+  --ctx-thinking: hsl(248 30% 58%);
+  --ctx-output: hsl(166 36% 45%);
 
   /* Elevation & Shadows */
   --shadow-card: 0 1px 2px rgb(0 0 0 / 0.025);
@@ -145,6 +145,22 @@
   --shadow-card: none;
   --shadow-popover: 0 6px 18px rgb(0 0 0 / 0.28), 0 1px 4px rgb(0 0 0 / 0.18);
   --shadow-overlay: 0 10px 28px rgb(0 0 0 / 0.34), 0 2px 8px rgb(0 0 0 / 0.20);
+  --metric-ok: hsl(154 42% 56%);
+  --metric-info: hsl(204 46% 60%);
+  --metric-warn: hsl(36 60% 58%);
+  --quota-reserved: hsl(258 44% 68%);
+  --ctx-tool-results: hsl(172 40% 55%);
+  --ctx-user-input: hsl(234 44% 68%);
+  --ctx-subagent-msg: hsl(268 38% 68%);
+  --ctx-checkpoint: hsl(38 52% 62%);
+  --ctx-system-tools: hsl(22 48% 64%);
+  --ctx-mcp-tools: hsl(342 42% 67%);
+  --ctx-skills: hsl(148 38% 56%);
+  --ctx-system-prompt: hsl(214 24% 64%);
+  --ctx-user-rules: hsl(6 44% 65%);
+  --ctx-input: hsl(28 50% 63%);
+  --ctx-thinking: hsl(248 38% 68%);
+  --ctx-output: hsl(166 40% 55%);
 }
 
 :root[data-font-scale="sm"],

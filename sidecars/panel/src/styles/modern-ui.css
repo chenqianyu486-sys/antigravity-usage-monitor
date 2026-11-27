@@ -236,7 +236,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   height: 2px;
   border: none;
   border-radius: 1px;
-  background: var(--text-primary);
+  background: color-mix(in srgb, var(--accent-primary) 85%, var(--text-primary));
   box-shadow: none;
   transition: transform 230ms var(--ease-modern);
 }
@@ -267,7 +267,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   height: 2px;
   border: none;
   border-radius: 1px;
-  background: var(--text-primary);
+  background: color-mix(in srgb, var(--accent-primary) 85%, var(--text-primary));
   box-shadow: none;
   transition: transform 220ms var(--ease-modern);
 }

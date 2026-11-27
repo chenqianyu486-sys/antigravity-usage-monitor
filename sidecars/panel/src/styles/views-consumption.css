@@ -320,7 +320,7 @@
 }
 
 .cons-metric-fill.tone-cost {
-  background-color: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
+  background-color: color-mix(in srgb, var(--accent-primary) 80%, var(--surface-panel));
 }
 
 .cons-metric-fill.tone-speed {
@@ -437,7 +437,7 @@
 }
 
 .trend-hover-dot {
-  fill: var(--text-primary);
+  fill: var(--accent-primary);
   stroke: var(--surface-panel);
   stroke-width: 1.8;
   pointer-events: none;

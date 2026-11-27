@@ -549,7 +549,7 @@
 }
 
 .cell-sparkline-wrap:not([class*="tone-"]):not([class*="accent-"]) {
-  color: color-mix(in srgb, var(--text-primary) 52%, transparent);
+  color: color-mix(in srgb, var(--accent-primary) 72%, var(--text-secondary));
 }
 
 .telemetry-matrix.is-large-trend[data-cols="1"] .cell-trend-left {
@@ -707,7 +707,7 @@
 .progress-fill {
   height: 100%;
   width: var(--fill-w, 0%);
-  background: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
+  background: color-mix(in srgb, var(--accent-primary) 82%, var(--surface-panel));
   transition: width var(--dur-normal) var(--ease-fast);
 }
 
@@ -771,7 +771,7 @@
 }
 
 .quota-legend-line.is-actual {
-  background: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
+  background: color-mix(in srgb, var(--accent-primary) 82%, var(--surface-panel));
 }
 
 .quota-legend-line.is-reserved {
@@ -1183,8 +1183,8 @@
 }
 
 .agent-badge.badge-main {
-  color: var(--text-primary);
-  background: var(--surface-subtle);
+  color: color-mix(in srgb, var(--accent-primary) 86%, var(--text-primary));
+  background: var(--accent-primary-soft);
 }
 
 .agent-badge.badge-sub-1 {

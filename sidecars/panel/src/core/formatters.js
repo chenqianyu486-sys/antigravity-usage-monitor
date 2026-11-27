@@ -1404,26 +1404,26 @@ export function formatLiveActivityDetail(act) {
  * 每项为 `[hue, saturationPct, lightnessPct]`。
  */
 const PERCEPTUAL_MODEL_COLOR_RING = [
-  [215, 10, 42], // Deep Graphite
-  [216, 6, 56],  // Cool Ash
-  [210, 12, 48], // Slate Mist
-  [220, 8, 36],  // Charcoal Ink
-  [205, 10, 62], // Pale Stone
-  [215, 5, 45],  // Pewter
-  [225, 11, 52], // Muted Dusk
-  [200, 8, 40],  // Mineral Slate
-  [230, 9, 58],  // Soft Steel
-  [212, 4, 50],  // Neutral Mid Gray
-  [208, 12, 44], // Dark Slate
-  [195, 7, 54],  // Fog Gray
-  [235, 8, 46],  // Iron Indigo
-  [215, 11, 60], // Light Slate
-  [35, 7, 48],   // Warm Stone
-  [222, 6, 38],  // Obsidian Ink
-  [180, 6, 50],  // Ash Sage
-  [202, 11, 52], // Crisp Slate
-  [250, 6, 54],  // Muted Zinc
-  [210, 8, 64],  // Silver Mist
+  [214, 42, 50], // Steel Blue
+  [158, 34, 46], // Morandi Sage
+  [24, 44, 54],  // Muted Terracotta
+  [258, 32, 56], // Dusty Lavender
+  [184, 34, 45], // Mineral Teal
+  [38, 44, 52],  // Warm Ochre
+  [342, 34, 56], // Dusty Rose
+  [230, 36, 56], // Soft Periwinkle
+  [140, 28, 47], // Moss Green
+  [202, 40, 48], // Slate Cerulean
+  [284, 28, 55], // Muted Plum
+  [14, 40, 54],  // Clay Coral
+  [168, 32, 46], // Seafoam Slate
+  [218, 22, 54], // Cool Slate
+  [46, 40, 50],  // Sand Gold
+  [318, 28, 54], // Mauve
+  [192, 36, 48], // Mist Cyan
+  [244, 30, 58], // Soft Indigo
+  [92, 24, 48],  // Olive Sage
+  [356, 36, 55], // Muted Carmine
 ];
 
 /**

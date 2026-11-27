@@ -256,7 +256,7 @@
 
 .wm-ring-fill {
   fill: none;
-  stroke: color-mix(in srgb, var(--text-primary) 72%, transparent);
+  stroke: color-mix(in srgb, var(--accent-primary) 82%, var(--text-primary));
   stroke-width: 2;
   stroke-linecap: round;
   transition:
@@ -265,7 +265,7 @@
 }
 
 .wm-ring-fill.is-quota {
-  stroke: color-mix(in srgb, var(--text-primary) 72%, transparent);
+  stroke: var(--metric-ok);
 }
 
 .wm-ring-fill.is-empty {

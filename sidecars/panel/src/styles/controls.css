@@ -111,7 +111,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: currentColor;
+  background: var(--metric-ok);
   flex-shrink: 0;
 }
 
@@ -135,6 +135,10 @@
   color: var(--metric-warn);
   background: transparent;
   border: none;
+}
+
+.status-tag.state-warn::before {
+  background: var(--metric-warn);
 }
 
 .icon-btn {
@@ -203,7 +207,7 @@
   left: 0;
   height: 2px;
   width: calc(100% / var(--pill-count, 4));
-  background: var(--text-primary);
+  background: color-mix(in srgb, var(--accent-primary) 85%, var(--text-primary));
   border: none;
   border-radius: 1px;
   transform: translate3d(calc(var(--active-index, 0) * 100%), 0, 0);
@@ -543,7 +547,7 @@
 }
 
 .select-option.is-selected {
-  background: var(--surface-hover);
+  background: var(--accent-primary-soft);
   color: var(--text-primary);
   font-weight: 600;
 }

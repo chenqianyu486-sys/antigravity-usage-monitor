@@ -73,7 +73,7 @@
   left: 0;
   height: 2px;
   width: calc(100% / var(--thirdnav-count, 4));
-  background: var(--text-primary);
+  background: color-mix(in srgb, var(--accent-primary) 85%, var(--text-primary));
   border: none;
   border-radius: 1px;
   transform: translate3d(calc(var(--active-third-index, 0) * 100%), 0, 0);
