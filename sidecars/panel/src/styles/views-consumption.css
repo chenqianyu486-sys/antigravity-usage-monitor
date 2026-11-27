@@ -181,14 +181,14 @@
 .cons-hero-cost {
   font-size: var(--fs-hero);
   font-weight: 700;
-  color: var(--accent-primary);
+  color: var(--text-primary);
   letter-spacing: -0.02em;
 }
 
 .cons-hero-cache {
   font-size: var(--fs-hero);
   font-weight: 700;
-  color: var(--ctx-cached);
+  color: var(--text-primary);
   letter-spacing: -0.02em;
 }
 
@@ -320,7 +320,7 @@
 }
 
 .cons-metric-fill.tone-cost {
-  background-color: var(--accent-primary);
+  background-color: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
 }
 
 .cons-metric-fill.tone-speed {
@@ -429,7 +429,7 @@
 }
 
 .trend-hover-line {
-  stroke: var(--accent-primary);
+  stroke: color-mix(in srgb, var(--text-primary) 45%, transparent);
   stroke-width: 1;
   stroke-dasharray: 2 2;
   opacity: 0.75;
@@ -437,7 +437,7 @@
 }
 
 .trend-hover-dot {
-  fill: var(--accent-primary);
+  fill: var(--text-primary);
   stroke: var(--surface-panel);
   stroke-width: 1.8;
   pointer-events: none;
@@ -937,7 +937,10 @@
 }
 
 .cons-top-conv-row.is-jumpable:hover .cons-top-conv-title {
-  color: var(--accent-primary);
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 2px;
 }
 
 .cons-top-conv-meta {

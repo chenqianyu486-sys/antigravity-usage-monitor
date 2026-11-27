@@ -87,8 +87,8 @@
   letter-spacing: 0.02em;
   border-radius: var(--radius-xs);
   border: none;
-  background: color-mix(in srgb, var(--accent-primary) 9%, transparent);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -116,9 +116,13 @@
 }
 
 .status-tag.state-running {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   background: transparent;
   border: none;
+}
+
+.status-tag.state-running::before {
+  background: var(--accent-primary);
 }
 
 .status-tag.state-synced {
@@ -163,7 +167,7 @@
 .btn-secondary:focus-visible,
 .btn-ghost-sm:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 55%, transparent);
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 35%, transparent);
 }
 
 .icon-btn:hover {
@@ -199,7 +203,7 @@
   left: 0;
   height: 2px;
   width: calc(100% / var(--pill-count, 4));
-  background: var(--accent-primary);
+  background: var(--text-primary);
   border: none;
   border-radius: 1px;
   transform: translate3d(calc(var(--active-index, 0) * 100%), 0, 0);
@@ -304,12 +308,12 @@
 }
 
 .pill-tab.is-active .svg-icon {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   stroke-width: 1.8;
 }
 
 .pill-tab.is-active .pill-tab-badge {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   opacity: 0.92;
 }
 
@@ -539,8 +543,8 @@
 }
 
 .select-option.is-selected {
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-hover);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -847,7 +851,7 @@
   width: var(--glider-w, 0px);
   height: var(--glider-h, 0px);
   border-radius: var(--radius-xs);
-  background: var(--accent-primary-soft);
+  background: var(--surface-hover);
   transform: translate3d(var(--glider-x, 0px), var(--glider-y, 0px), 0);
   opacity: 0;
   pointer-events: none;
@@ -897,8 +901,8 @@
 }
 
 .seg-btn.is-active {
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-hover);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -909,7 +913,7 @@
 
 .segmented.has-glider .seg-btn.is-active {
   background: transparent;
-  color: var(--accent-primary);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -996,7 +1000,7 @@
 
 .scrollbar-rail:hover .scrollbar-thumb,
 .scrollbar-rail.is-dragging .scrollbar-thumb {
-  background: color-mix(in srgb, var(--accent-primary) 72%, transparent);
+  background: color-mix(in srgb, var(--text-primary) 48%, transparent);
 }
 
 /* --- 8. 设置表单与按钮控件 (Settings Form & Buttons) --- */
@@ -1087,8 +1091,8 @@
   font-weight: 600;
   border-radius: var(--radius-xs);
   border: none;
-  background: color-mix(in srgb, var(--accent-primary) 9%, transparent);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   cursor: pointer;
   white-space: nowrap;
   transition: opacity var(--dur-instant) var(--ease-fast), transform var(--dur-instant) var(--ease-fast);
@@ -1367,8 +1371,8 @@
   padding: 0 9px;
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-xs);
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   font-family: var(--font-sans);
   font-size: var(--fs-xs);
   font-weight: 600;
@@ -1378,7 +1382,7 @@
 }
 
 .app-toast-action:hover {
-  background: color-mix(in srgb, var(--accent-primary) 22%, transparent);
+  background: var(--surface-hover);
 }
 
 .app-toast-action[hidden] {

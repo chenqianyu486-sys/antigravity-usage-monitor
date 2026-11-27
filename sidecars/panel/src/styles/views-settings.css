@@ -73,7 +73,7 @@
   left: 0;
   height: 2px;
   width: calc(100% / var(--thirdnav-count, 4));
-  background: var(--accent-primary);
+  background: var(--text-primary);
   border: none;
   border-radius: 1px;
   transform: translate3d(calc(var(--active-third-index, 0) * 100%), 0, 0);
@@ -113,7 +113,7 @@
 }
 
 .structure-thirdnav-btn.is-active {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -170,8 +170,8 @@
 }
 
 .theme-host-chip.is-active {
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-hover);
   font-weight: 600;
 }
 
@@ -247,7 +247,7 @@
 }
 
 .collapsible-trigger:hover {
-  color: var(--accent-primary);
+  color: var(--text-primary);
 }
 
 .collapsible-title-static {
@@ -436,8 +436,8 @@
   width: 22px;
   height: 22px;
   border-radius: var(--radius-pill);
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   flex-shrink: 0;
 }
 
@@ -780,8 +780,8 @@
   padding: 2px 9px;
   font-size: var(--fs-md);
   font-weight: 500;
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
   border: none;
   border-radius: var(--radius-sm);
   cursor: pointer;
@@ -791,7 +791,7 @@
 }
 
 .slot-add-btn:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  background: var(--surface-hover);
 }
 
 .slot-add-btn:disabled {

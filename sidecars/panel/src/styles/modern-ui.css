@@ -36,7 +36,7 @@
   --modern-stripe-bg: color-mix(in srgb, var(--text-primary) 2.2%, transparent);
   --text-secondary: var(--muted-foreground, color-mix(in srgb, var(--text-primary) 72%, transparent));
   --text-muted: color-mix(in srgb, var(--text-secondary) 78%, transparent);
-  --modern-active-accent: var(--accent-primary);
+  --modern-active-accent: var(--text-primary);
   --shadow-popover: 0 6px 18px rgb(0 0 0 / 0.28), 0 1px 4px rgb(0 0 0 / 0.18);
   --shadow-overlay: 0 10px 28px rgb(0 0 0 / 0.34), 0 2px 8px rgb(0 0 0 / 0.20);
 }
@@ -60,7 +60,7 @@
   --modern-stripe-bg: color-mix(in srgb, var(--text-primary) 2%, transparent);
   --text-secondary: var(--muted-foreground, color-mix(in srgb, var(--text-primary) 62%, transparent));
   --text-muted: color-mix(in srgb, var(--text-secondary) 78%, transparent);
-  --modern-active-accent: var(--accent-primary);
+  --modern-active-accent: var(--text-primary);
   --shadow-popover: 0 4px 14px rgb(0 0 0 / 0.08), 0 1px 3px rgb(0 0 0 / 0.05);
   --shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.10), 0 2px 6px rgb(0 0 0 / 0.05);
 }
@@ -115,17 +115,17 @@
   }
   20% {
     opacity: 0.84;
-    background-color: color-mix(in srgb, var(--accent-primary) 7.5%, transparent);
+    background-color: color-mix(in srgb, var(--text-primary) 5%, transparent);
     animation-timing-function: ease-out;
   }
   36% {
     opacity: 1;
-    background-color: color-mix(in srgb, var(--accent-primary) 6%, transparent);
+    background-color: color-mix(in srgb, var(--text-primary) 4%, transparent);
     animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   }
   70% {
     opacity: 1;
-    background-color: color-mix(in srgb, var(--accent-primary) 2%, transparent);
+    background-color: color-mix(in srgb, var(--text-primary) 1.5%, transparent);
     animation-timing-function: ease-out;
   }
   100% {
@@ -236,7 +236,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   height: 2px;
   border: none;
   border-radius: 1px;
-  background: var(--accent-primary);
+  background: var(--text-primary);
   box-shadow: none;
   transition: transform 230ms var(--ease-modern);
 }
@@ -267,7 +267,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   height: 2px;
   border: none;
   border-radius: 1px;
-  background: var(--accent-primary);
+  background: var(--text-primary);
   box-shadow: none;
   transition: transform 220ms var(--ease-modern);
 }
@@ -351,8 +351,8 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .ctx-agent-pill.is-active,
 [data-modern-ui="true"] .theme-host-chip.is-active {
   border: none;
-  color: var(--modern-active-accent);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .ctx-agent-pill.is-more-toggle {
@@ -627,12 +627,12 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .data-table tbody tr.is-compaction,
 [data-modern-ui="true"] .data-table:not(.is-virtualized) tbody tr.is-compaction:nth-child(even),
 [data-modern-ui="true"] .data-table.is-virtualized tbody tr.is-stripe-even.is-compaction {
-  background: color-mix(in srgb, var(--accent-primary) 12%, transparent);
+  background: color-mix(in srgb, var(--accent-primary) 6%, transparent);
 }
 
 [data-modern-ui="true"] .data-table tbody tr.is-compaction:hover,
 [data-modern-ui="true"] .data-table.is-virtualized tbody tr.is-stripe-even.is-compaction:hover {
-  background: color-mix(in srgb, var(--accent-primary) 19%, transparent);
+  background: color-mix(in srgb, var(--accent-primary) 10%, transparent);
 }
 
 [data-modern-ui="true"] .data-table tbody tr.is-anomaly-warn,
@@ -733,7 +733,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 
 [data-modern-ui="true"] .smodel-card.is-fit-active {
   border: none;
-  background: var(--accent-primary-soft);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .steps-anomaly-filterbar {
@@ -875,8 +875,8 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .ui-search-wrap:focus-within,
 [data-modern-ui="true"] .smig-search-wrap:focus-within,
 [data-modern-ui="true"] .steps-search-wrap:focus-within {
-  border-color: var(--accent-primary);
-  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 30%, transparent);
+  border-color: color-mix(in srgb, var(--accent-primary) 40%, var(--border-hairline));
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 24%, transparent);
 }
 
 [data-modern-ui="true"] .ui-search-wrap,
@@ -915,15 +915,15 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 
 [data-modern-ui="true"] .smig-item.is-selected {
   border: none;
-  background: var(--accent-primary-soft);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .smig-item.is-selected:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  background: var(--modern-pill-select-hover);
 }
 
 [data-modern-ui="true"] .smig-item.is-selected .smig-item-title {
-  color: var(--modern-active-accent);
+  color: var(--text-primary);
 }
 
 [data-modern-ui="true"] .smig-checkbox {
@@ -987,11 +987,11 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 }
 
 [data-modern-ui="true"] .smgr-item.is-checked {
-  background: var(--accent-primary-soft);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .smgr-item.is-checked .smgr-item-title {
-  color: var(--modern-active-accent);
+  color: var(--text-primary);
 }
 
 [data-modern-ui="true"] .smgr-prefs-drawer,

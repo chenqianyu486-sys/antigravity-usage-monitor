@@ -189,7 +189,10 @@
 }
 
 .live-task-title:hover {
-  color: var(--accent-primary);
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 2px;
 }
 
 .live-task-header-right {
@@ -234,8 +237,8 @@
 }
 
 .live-sub-toggle.is-expanded {
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-hover);
 }
 
 .live-task-main-row {
@@ -273,8 +276,8 @@
 .live-activity-progress {
   font-size: var(--fs-sm);
   font-weight: 600;
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
   padding: 0 5px;
   border-radius: var(--radius-xs);
   white-space: nowrap;
@@ -546,7 +549,7 @@
 }
 
 .cell-sparkline-wrap:not([class*="tone-"]):not([class*="accent-"]) {
-  color: var(--accent-primary);
+  color: color-mix(in srgb, var(--text-primary) 52%, transparent);
 }
 
 .telemetry-matrix.is-large-trend[data-cols="1"] .cell-trend-left {
@@ -704,7 +707,7 @@
 .progress-fill {
   height: 100%;
   width: var(--fill-w, 0%);
-  background: var(--accent-primary);
+  background: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
   transition: width var(--dur-normal) var(--ease-fast);
 }
 
@@ -768,7 +771,7 @@
 }
 
 .quota-legend-line.is-actual {
-  background: var(--accent-primary);
+  background: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
 }
 
 .quota-legend-line.is-reserved {
@@ -806,8 +809,8 @@
 .quota-rate-help-btn:hover,
 .quota-rate-help-btn:focus-visible,
 .quota-rate-help-btn.is-open {
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-hover);
   outline: none;
 }
 
@@ -1125,8 +1128,8 @@
 }
 
 .ctx-agent-pill.is-active {
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-hover);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -1180,8 +1183,8 @@
 }
 
 .agent-badge.badge-main {
-  color: var(--accent-primary);
-  background: color-mix(in srgb, var(--accent-primary) 9%, transparent);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
 }
 
 .agent-badge.badge-sub-1 {

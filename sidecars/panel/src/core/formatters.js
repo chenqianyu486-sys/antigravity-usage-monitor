@@ -1404,26 +1404,26 @@ export function formatLiveActivityDetail(act) {
  * 每项为 `[hue, saturationPct, lightnessPct]`。
  */
 const PERCEPTUAL_MODEL_COLOR_RING = [
-  [215, 28, 48], // Steel Blue
-  [216, 14, 42], // Slate Graphite
-  [210, 22, 54], // Cool Mist Blue
-  [225, 20, 48], // Muted Indigo
-  [200, 22, 44], // Deep Slate Cyan
-  [215, 10, 56], // Pewter Gray
-  [220, 26, 56], // Soft Sky Slate
-  [190, 18, 46], // Muted Sage Slate
-  [235, 18, 52], // Soft Periwinkle
-  [210, 12, 38], // Charcoal Slate
-  [205, 26, 42], // Deep Cobalt Slate
-  [175, 16, 44], // Mineral Teal
-  [245, 16, 54], // Muted Lavender Gray
-  [215, 24, 60], // Pale Steel
-  [35, 20, 48],  // Warm Taupe
-  [222, 18, 40], // Dark Slate
-  [160, 14, 48], // Cool Ash Sage
-  [202, 28, 50], // Crisp Slate Blue
-  [260, 14, 52], // Neutral Plum Gray
-  [212, 16, 50], // Neutral Slate
+  [215, 10, 42], // Deep Graphite
+  [216, 6, 56],  // Cool Ash
+  [210, 12, 48], // Slate Mist
+  [220, 8, 36],  // Charcoal Ink
+  [205, 10, 62], // Pale Stone
+  [215, 5, 45],  // Pewter
+  [225, 11, 52], // Muted Dusk
+  [200, 8, 40],  // Mineral Slate
+  [230, 9, 58],  // Soft Steel
+  [212, 4, 50],  // Neutral Mid Gray
+  [208, 12, 44], // Dark Slate
+  [195, 7, 54],  // Fog Gray
+  [235, 8, 46],  // Iron Indigo
+  [215, 11, 60], // Light Slate
+  [35, 7, 48],   // Warm Stone
+  [222, 6, 38],  // Obsidian Ink
+  [180, 6, 50],  // Ash Sage
+  [202, 11, 52], // Crisp Slate
+  [250, 6, 54],  // Muted Zinc
+  [210, 8, 64],  // Silver Mist
 ];
 
 /**

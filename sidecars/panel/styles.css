@@ -24,7 +24,7 @@
   --surface-subtle: var(--muted, color-mix(in srgb, var(--surface-panel) 96%, var(--text-primary) 4%));
   --surface-track: var(--secondary, color-mix(in srgb, var(--border-hairline) 46%, var(--surface-panel)));
   --surface-hover: var(--secondary, color-mix(in srgb, var(--text-primary) 6%, var(--surface-panel)));
-  --surface-active: color-mix(in srgb, var(--accent-primary) 11%, var(--surface-panel));
+  --surface-active: color-mix(in srgb, var(--text-primary) 9%, var(--surface-panel));
 
   
   --border-card: var(
@@ -76,14 +76,14 @@
       var(--vscode-textLink-foreground, var(--vscode-button-background, hsl(217 82% 51%)))
     )
   );
-  --accent-primary-soft: color-mix(in srgb, var(--accent-primary) 13%, transparent);
-  --accent-primary-border: color-mix(in srgb, var(--accent-primary) 38%, var(--border-hairline));
+  --accent-primary-soft: color-mix(in srgb, var(--accent-primary) 7%, transparent);
+  --accent-primary-border: color-mix(in srgb, var(--accent-primary) 24%, var(--border-hairline));
 
   --metric-speed: var(--text-primary);
   --metric-speed-soft: color-mix(in srgb, var(--text-primary) 8%, transparent);
 
-  --metric-ok: color-mix(in srgb, var(--accent-primary) 72%, var(--text-primary));
-  --metric-ok-soft: color-mix(in srgb, var(--accent-primary) 10%, transparent);
+  --metric-ok: var(--text-primary);
+  --metric-ok-soft: color-mix(in srgb, var(--text-primary) 7%, transparent);
 
   --metric-info: var(--text-secondary);
   --metric-info-soft: color-mix(in srgb, var(--text-primary) 7%, transparent);
@@ -94,27 +94,27 @@
   --metric-danger: color-mix(in srgb, var(--error, var(--destructive, hsl(4 56% 52%))) 84%, var(--text-primary));
   --metric-danger-soft: color-mix(in srgb, var(--metric-danger) 10%, transparent);
 
-  --quota-reserved: color-mix(in srgb, var(--accent-primary) 52%, var(--text-secondary));
-  --quota-reserved-soft: color-mix(in srgb, var(--accent-primary) 10%, transparent);
-  --quota-reserved-border: color-mix(in srgb, var(--accent-primary) 26%, transparent);
+  --quota-reserved: color-mix(in srgb, var(--text-primary) 34%, var(--surface-panel));
+  --quota-reserved-soft: color-mix(in srgb, var(--text-primary) 6%, transparent);
+  --quota-reserved-border: color-mix(in srgb, var(--text-primary) 16%, transparent);
 
   
-  --ctx-assistant: color-mix(in srgb, var(--accent-primary) 88%, var(--surface-panel));
-  --ctx-tool-results: color-mix(in srgb, var(--accent-primary) 64%, var(--surface-panel));
-  --ctx-user-input: color-mix(in srgb, var(--accent-primary) 46%, var(--text-primary) 30%);
-  --ctx-subagent-msg: color-mix(in srgb, var(--accent-primary) 40%, var(--surface-panel));
-  --ctx-checkpoint: color-mix(in srgb, var(--accent-primary) 26%, var(--text-secondary));
-  --ctx-system-tools: color-mix(in srgb, var(--text-primary) 56%, var(--surface-panel));
-  --ctx-mcp-tools: color-mix(in srgb, var(--text-primary) 44%, var(--surface-panel));
-  --ctx-skills: color-mix(in srgb, var(--text-primary) 34%, var(--surface-panel));
-  --ctx-system-prompt: color-mix(in srgb, var(--text-primary) 24%, var(--surface-panel));
-  --ctx-user-rules: color-mix(in srgb, var(--text-primary) 16%, var(--surface-panel));
+  --ctx-assistant: color-mix(in srgb, var(--text-primary) 82%, var(--surface-panel));
+  --ctx-tool-results: color-mix(in srgb, var(--text-primary) 70%, var(--surface-panel));
+  --ctx-user-input: color-mix(in srgb, var(--text-primary) 60%, var(--surface-panel));
+  --ctx-subagent-msg: color-mix(in srgb, var(--text-primary) 51%, var(--surface-panel));
+  --ctx-checkpoint: color-mix(in srgb, var(--text-primary) 43%, var(--surface-panel));
+  --ctx-system-tools: color-mix(in srgb, var(--text-primary) 36%, var(--surface-panel));
+  --ctx-mcp-tools: color-mix(in srgb, var(--text-primary) 29%, var(--surface-panel));
+  --ctx-skills: color-mix(in srgb, var(--text-primary) 23%, var(--surface-panel));
+  --ctx-system-prompt: color-mix(in srgb, var(--text-primary) 17%, var(--surface-panel));
+  --ctx-user-rules: color-mix(in srgb, var(--text-primary) 12%, var(--surface-panel));
 
   
-  --ctx-cached: var(--accent-primary);
-  --ctx-input: color-mix(in srgb, var(--accent-primary) 58%, var(--text-primary) 30%);
-  --ctx-thinking: color-mix(in srgb, var(--text-primary) 28%, var(--surface-panel));
-  --ctx-output: color-mix(in srgb, var(--text-primary) 50%, var(--surface-panel));
+  --ctx-cached: color-mix(in srgb, var(--text-primary) 78%, var(--surface-panel));
+  --ctx-input: color-mix(in srgb, var(--text-primary) 56%, var(--surface-panel));
+  --ctx-thinking: color-mix(in srgb, var(--text-primary) 18%, var(--surface-panel));
+  --ctx-output: color-mix(in srgb, var(--text-primary) 36%, var(--surface-panel));
 
   
   --shadow-card: 0 1px 2px rgb(0 0 0 / 0.025);
@@ -483,8 +483,8 @@ html[data-standalone="true"] .app-shell {
   letter-spacing: 0.02em;
   border-radius: var(--radius-xs);
   border: none;
-  background: color-mix(in srgb, var(--accent-primary) 9%, transparent);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -512,9 +512,13 @@ html[data-standalone="true"] .app-shell {
 }
 
 .status-tag.state-running {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   background: transparent;
   border: none;
+}
+
+.status-tag.state-running::before {
+  background: var(--accent-primary);
 }
 
 .status-tag.state-synced {
@@ -559,7 +563,7 @@ html[data-standalone="true"] .app-shell {
 .btn-secondary:focus-visible,
 .btn-ghost-sm:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 55%, transparent);
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 35%, transparent);
 }
 
 .icon-btn:hover {
@@ -594,7 +598,7 @@ html[data-standalone="true"] .app-shell {
   left: 0;
   height: 2px;
   width: calc(100% / var(--pill-count, 4));
-  background: var(--accent-primary);
+  background: var(--text-primary);
   border: none;
   border-radius: 1px;
   transform: translate3d(calc(var(--active-index, 0) * 100%), 0, 0);
@@ -699,12 +703,12 @@ html[data-standalone="true"] .app-shell {
 }
 
 .pill-tab.is-active .svg-icon {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   stroke-width: 1.8;
 }
 
 .pill-tab.is-active .pill-tab-badge {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   opacity: 0.92;
 }
 
@@ -933,8 +937,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .select-option.is-selected {
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-hover);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -1238,7 +1242,7 @@ html[data-standalone="true"] .app-shell {
   width: var(--glider-w, 0px);
   height: var(--glider-h, 0px);
   border-radius: var(--radius-xs);
-  background: var(--accent-primary-soft);
+  background: var(--surface-hover);
   transform: translate3d(var(--glider-x, 0px), var(--glider-y, 0px), 0);
   opacity: 0;
   pointer-events: none;
@@ -1288,8 +1292,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .seg-btn.is-active {
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-hover);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -1300,7 +1304,7 @@ html[data-standalone="true"] .app-shell {
 
 .segmented.has-glider .seg-btn.is-active {
   background: transparent;
-  color: var(--accent-primary);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -1386,7 +1390,7 @@ html[data-standalone="true"] .app-shell {
 
 .scrollbar-rail:hover .scrollbar-thumb,
 .scrollbar-rail.is-dragging .scrollbar-thumb {
-  background: color-mix(in srgb, var(--accent-primary) 72%, transparent);
+  background: color-mix(in srgb, var(--text-primary) 48%, transparent);
 }
 
 .form-row {
@@ -1476,8 +1480,8 @@ html[data-standalone="true"] .app-shell {
   font-weight: 600;
   border-radius: var(--radius-xs);
   border: none;
-  background: color-mix(in srgb, var(--accent-primary) 9%, transparent);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   cursor: pointer;
   white-space: nowrap;
   transition: opacity var(--dur-instant) var(--ease-fast), transform var(--dur-instant) var(--ease-fast);
@@ -1753,8 +1757,8 @@ html[data-standalone="true"] .app-shell {
   padding: 0 9px;
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-xs);
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   font-family: var(--font-sans);
   font-size: var(--fs-xs);
   font-weight: 600;
@@ -1764,7 +1768,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .app-toast-action:hover {
-  background: color-mix(in srgb, var(--accent-primary) 22%, transparent);
+  background: var(--surface-hover);
 }
 
 .app-toast-action[hidden] {
@@ -1969,7 +1973,10 @@ html[data-standalone="true"] .app-shell {
 }
 
 .live-task-title:hover {
-  color: var(--accent-primary);
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 2px;
 }
 
 .live-task-header-right {
@@ -2014,8 +2021,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .live-sub-toggle.is-expanded {
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-hover);
 }
 
 .live-task-main-row {
@@ -2053,8 +2060,8 @@ html[data-standalone="true"] .app-shell {
 .live-activity-progress {
   font-size: var(--fs-sm);
   font-weight: 600;
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
   padding: 0 5px;
   border-radius: var(--radius-xs);
   white-space: nowrap;
@@ -2325,7 +2332,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .cell-sparkline-wrap:not([class*="tone-"]):not([class*="accent-"]) {
-  color: var(--accent-primary);
+  color: color-mix(in srgb, var(--text-primary) 52%, transparent);
 }
 
 .telemetry-matrix.is-large-trend[data-cols="1"] .cell-trend-left {
@@ -2481,7 +2488,7 @@ html[data-standalone="true"] .app-shell {
 .progress-fill {
   height: 100%;
   width: var(--fill-w, 0%);
-  background: var(--accent-primary);
+  background: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
   transition: width var(--dur-normal) var(--ease-fast);
 }
 
@@ -2545,7 +2552,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .quota-legend-line.is-actual {
-  background: var(--accent-primary);
+  background: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
 }
 
 .quota-legend-line.is-reserved {
@@ -2582,8 +2589,8 @@ html[data-standalone="true"] .app-shell {
 .quota-rate-help-btn:hover,
 .quota-rate-help-btn:focus-visible,
 .quota-rate-help-btn.is-open {
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-hover);
   outline: none;
 }
 
@@ -2898,8 +2905,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .ctx-agent-pill.is-active {
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-hover);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -2953,8 +2960,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .agent-badge.badge-main {
-  color: var(--accent-primary);
-  background: color-mix(in srgb, var(--accent-primary) 9%, transparent);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
 }
 
 .agent-badge.badge-sub-1 {
@@ -3154,14 +3161,14 @@ html[data-standalone="true"] .app-shell {
 .cons-hero-cost {
   font-size: var(--fs-hero);
   font-weight: 700;
-  color: var(--accent-primary);
+  color: var(--text-primary);
   letter-spacing: -0.02em;
 }
 
 .cons-hero-cache {
   font-size: var(--fs-hero);
   font-weight: 700;
-  color: var(--ctx-cached);
+  color: var(--text-primary);
   letter-spacing: -0.02em;
 }
 
@@ -3291,7 +3298,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .cons-metric-fill.tone-cost {
-  background-color: var(--accent-primary);
+  background-color: color-mix(in srgb, var(--text-primary) 72%, var(--surface-panel));
 }
 
 .cons-metric-fill.tone-speed {
@@ -3399,7 +3406,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .trend-hover-line {
-  stroke: var(--accent-primary);
+  stroke: color-mix(in srgb, var(--text-primary) 45%, transparent);
   stroke-width: 1;
   stroke-dasharray: 2 2;
   opacity: 0.75;
@@ -3407,7 +3414,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .trend-hover-dot {
-  fill: var(--accent-primary);
+  fill: var(--text-primary);
   stroke: var(--surface-panel);
   stroke-width: 1.8;
   pointer-events: none;
@@ -3905,7 +3912,10 @@ html[data-standalone="true"] .app-shell {
 }
 
 .cons-top-conv-row.is-jumpable:hover .cons-top-conv-title {
-  color: var(--accent-primary);
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 2px;
 }
 
 .cons-top-conv-meta {
@@ -4578,7 +4588,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .data-table th.is-sorted {
-  color: var(--accent-primary);
+  color: var(--text-primary);
 }
 
 .step-th-inner {
@@ -4594,7 +4604,7 @@ html[data-standalone="true"] .app-shell {
 
 .step-sort-icon {
   flex-shrink: 0;
-  color: var(--accent-primary);
+  color: var(--text-primary);
 }
 
 .step-sort-icon[hidden] {
@@ -4745,7 +4755,7 @@ html[data-standalone="true"] .app-shell {
 
 .turn-rail {
   --rail-line: color-mix(in srgb, var(--text-secondary) 28%, var(--border-hairline));
-  --rail-dot: color-mix(in srgb, var(--accent-primary) 52%, var(--text-secondary));
+  --rail-dot: color-mix(in srgb, var(--text-primary) 46%, transparent);
   position: absolute;
   top: 0;
   bottom: -1px;
@@ -4755,13 +4765,13 @@ html[data-standalone="true"] .app-shell {
 }
 
 .turn-rail.is-latest {
-  --rail-line: color-mix(in srgb, var(--accent-primary) 62%, var(--surface-panel));
-  --rail-dot: var(--accent-primary);
+  --rail-line: color-mix(in srgb, var(--text-primary) 52%, var(--surface-panel));
+  --rail-dot: color-mix(in srgb, var(--text-primary) 78%, transparent);
 }
 
 .steps-data-table tbody tr:hover .turn-rail {
-  --rail-line: color-mix(in srgb, var(--accent-primary) 78%, var(--surface-panel));
-  --rail-dot: var(--accent-primary);
+  --rail-line: color-mix(in srgb, var(--text-primary) 68%, var(--surface-panel));
+  --rail-dot: var(--text-primary);
 }
 
 .turn-rail::before {
@@ -4848,19 +4858,19 @@ html[data-standalone="true"] .app-shell {
 }
 
 .data-table tbody tr.is-compaction {
-  background: color-mix(in srgb, var(--accent-primary) 11%, transparent);
+  background: color-mix(in srgb, var(--accent-primary) 6%, transparent);
 }
 
 .data-table tbody tr.is-compaction:hover {
-  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  background: color-mix(in srgb, var(--accent-primary) 10%, transparent);
 }
 
 .data-table tbody tr.is-compaction td:first-child {
-  box-shadow: inset 2px 0 0 var(--accent-primary);
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--accent-primary) 55%, transparent);
 }
 
 .data-table tbody tr.is-compaction td:first-child > span:not(.agent-badge):not(.turn-rail) {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -5681,8 +5691,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .smodel-card.is-fit-active {
-  border-color: var(--accent-primary-border);
-  background: color-mix(in srgb, var(--accent-primary) 4.5%, var(--surface-panel));
+  border-color: var(--border-strong);
+  background: var(--surface-subtle);
 }
 
 .smodel-head {
@@ -5878,7 +5888,7 @@ html[data-standalone="true"] .app-shell {
   left: 0;
   height: 2px;
   width: calc(100% / var(--thirdnav-count, 4));
-  background: var(--accent-primary);
+  background: var(--text-primary);
   border: none;
   border-radius: 1px;
   transform: translate3d(calc(var(--active-third-index, 0) * 100%), 0, 0);
@@ -5918,7 +5928,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .structure-thirdnav-btn.is-active {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
@@ -5974,8 +5984,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .theme-host-chip.is-active {
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-hover);
   font-weight: 600;
 }
 
@@ -6050,7 +6060,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .collapsible-trigger:hover {
-  color: var(--accent-primary);
+  color: var(--text-primary);
 }
 
 .collapsible-title-static {
@@ -6238,8 +6248,8 @@ html[data-standalone="true"] .app-shell {
   width: 22px;
   height: 22px;
   border-radius: var(--radius-pill);
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
   flex-shrink: 0;
 }
 
@@ -6580,8 +6590,8 @@ html[data-standalone="true"] .app-shell {
   padding: 2px 9px;
   font-size: var(--fs-md);
   font-weight: 500;
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
   border: none;
   border-radius: var(--radius-sm);
   cursor: pointer;
@@ -6591,7 +6601,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .slot-add-btn:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  background: var(--surface-hover);
 }
 
 .slot-add-btn:disabled {
@@ -8671,7 +8681,7 @@ html[data-standalone="true"] .app-shell {
 
 .wm-ring-fill {
   fill: none;
-  stroke: var(--accent-primary);
+  stroke: color-mix(in srgb, var(--text-primary) 72%, transparent);
   stroke-width: 2;
   stroke-linecap: round;
   transition:
@@ -8680,7 +8690,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .wm-ring-fill.is-quota {
-  stroke: var(--accent-primary);
+  stroke: color-mix(in srgb, var(--text-primary) 72%, transparent);
 }
 
 .wm-ring-fill.is-empty {
@@ -8722,7 +8732,7 @@ html[data-standalone="true"] .app-shell {
 }
 
 .wm-seg-speed.state-running:not([class*="tone-"]) {
-  color: var(--accent-primary);
+  color: var(--text-primary);
   font-weight: 500;
 }
 
@@ -8847,7 +8857,7 @@ html[data-standalone="true"] .app-shell {
   padding: 0 7px;
   margin: 0;
   background: transparent;
-  color: var(--accent-primary);
+  color: var(--text-secondary);
   border: none;
   border-radius: var(--radius-pill);
   font-family: inherit;
@@ -8862,13 +8872,13 @@ html[data-standalone="true"] .app-shell {
   -webkit-app-region: no-drag;
   transition:
     background-color var(--dur-instant) var(--ease-fast),
-    border-color var(--dur-instant) var(--ease-fast),
+    color var(--dur-instant) var(--ease-fast),
     transform var(--dur-instant) var(--ease-fast);
 }
 
 .wm-update-btn:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
-  border-color: color-mix(in srgb, var(--accent-primary) 40%, transparent);
+  background: var(--surface-hover);
+  color: var(--text-primary);
 }
 
 .wm-update-btn:active:not(:disabled) {
@@ -9126,8 +9136,8 @@ html[data-standalone="true"] .app-shell {
   gap: var(--space-2);
   padding: 5px 10px;
   border-radius: var(--radius-xs);
-  background: var(--accent-primary-soft);
-  border: 1px solid var(--accent-primary-border);
+  background: var(--surface-subtle);
+  border: none;
   font-size: var(--fs-base-sm);
   line-height: 1.3;
 }
@@ -9136,7 +9146,7 @@ html[data-standalone="true"] .app-shell {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  color: var(--accent-primary);
+  color: var(--text-primary);
   font-weight: 600;
   white-space: nowrap;
 }
@@ -9167,8 +9177,8 @@ html[data-standalone="true"] .app-shell {
   padding: 1px 5px;
   font-size: var(--fs-xs);
   font-weight: 600;
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
   border-radius: var(--radius-xs);
   flex-shrink: 0;
 }
@@ -9188,8 +9198,8 @@ html[data-standalone="true"] .app-shell {
 }
 
 .wm-session-tag.is-here {
-  color: var(--accent-primary);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--surface-subtle);
 }
 
 .wm-task-metrics {
@@ -9283,7 +9293,7 @@ html[data-standalone="true"] .app-shell {
   --modern-stripe-bg: color-mix(in srgb, var(--text-primary) 2.2%, transparent);
   --text-secondary: var(--muted-foreground, color-mix(in srgb, var(--text-primary) 72%, transparent));
   --text-muted: color-mix(in srgb, var(--text-secondary) 78%, transparent);
-  --modern-active-accent: var(--accent-primary);
+  --modern-active-accent: var(--text-primary);
   --shadow-popover: 0 6px 18px rgb(0 0 0 / 0.28), 0 1px 4px rgb(0 0 0 / 0.18);
   --shadow-overlay: 0 10px 28px rgb(0 0 0 / 0.34), 0 2px 8px rgb(0 0 0 / 0.20);
 }
@@ -9307,7 +9317,7 @@ html[data-standalone="true"] .app-shell {
   --modern-stripe-bg: color-mix(in srgb, var(--text-primary) 2%, transparent);
   --text-secondary: var(--muted-foreground, color-mix(in srgb, var(--text-primary) 62%, transparent));
   --text-muted: color-mix(in srgb, var(--text-secondary) 78%, transparent);
-  --modern-active-accent: var(--accent-primary);
+  --modern-active-accent: var(--text-primary);
   --shadow-popover: 0 4px 14px rgb(0 0 0 / 0.08), 0 1px 3px rgb(0 0 0 / 0.05);
   --shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.10), 0 2px 6px rgb(0 0 0 / 0.05);
 }
@@ -9362,17 +9372,17 @@ html[data-standalone="true"] .app-shell {
   }
   20% {
     opacity: 0.84;
-    background-color: color-mix(in srgb, var(--accent-primary) 7.5%, transparent);
+    background-color: color-mix(in srgb, var(--text-primary) 5%, transparent);
     animation-timing-function: ease-out;
   }
   36% {
     opacity: 1;
-    background-color: color-mix(in srgb, var(--accent-primary) 6%, transparent);
+    background-color: color-mix(in srgb, var(--text-primary) 4%, transparent);
     animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   }
   70% {
     opacity: 1;
-    background-color: color-mix(in srgb, var(--accent-primary) 2%, transparent);
+    background-color: color-mix(in srgb, var(--text-primary) 1.5%, transparent);
     animation-timing-function: ease-out;
   }
   100% {
@@ -9482,7 +9492,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   height: 2px;
   border: none;
   border-radius: 1px;
-  background: var(--accent-primary);
+  background: var(--text-primary);
   box-shadow: none;
   transition: transform 230ms var(--ease-modern);
 }
@@ -9513,7 +9523,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   height: 2px;
   border: none;
   border-radius: 1px;
-  background: var(--accent-primary);
+  background: var(--text-primary);
   box-shadow: none;
   transition: transform 220ms var(--ease-modern);
 }
@@ -9596,8 +9606,8 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .ctx-agent-pill.is-active,
 [data-modern-ui="true"] .theme-host-chip.is-active {
   border: none;
-  color: var(--modern-active-accent);
-  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .ctx-agent-pill.is-more-toggle {
@@ -9867,12 +9877,12 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .data-table tbody tr.is-compaction,
 [data-modern-ui="true"] .data-table:not(.is-virtualized) tbody tr.is-compaction:nth-child(even),
 [data-modern-ui="true"] .data-table.is-virtualized tbody tr.is-stripe-even.is-compaction {
-  background: color-mix(in srgb, var(--accent-primary) 12%, transparent);
+  background: color-mix(in srgb, var(--accent-primary) 6%, transparent);
 }
 
 [data-modern-ui="true"] .data-table tbody tr.is-compaction:hover,
 [data-modern-ui="true"] .data-table.is-virtualized tbody tr.is-stripe-even.is-compaction:hover {
-  background: color-mix(in srgb, var(--accent-primary) 19%, transparent);
+  background: color-mix(in srgb, var(--accent-primary) 10%, transparent);
 }
 
 [data-modern-ui="true"] .data-table tbody tr.is-anomaly-warn,
@@ -9973,7 +9983,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 
 [data-modern-ui="true"] .smodel-card.is-fit-active {
   border: none;
-  background: var(--accent-primary-soft);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .steps-anomaly-filterbar {
@@ -10114,8 +10124,8 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .ui-search-wrap:focus-within,
 [data-modern-ui="true"] .smig-search-wrap:focus-within,
 [data-modern-ui="true"] .steps-search-wrap:focus-within {
-  border-color: var(--accent-primary);
-  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 30%, transparent);
+  border-color: color-mix(in srgb, var(--accent-primary) 40%, var(--border-hairline));
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent-primary) 24%, transparent);
 }
 
 [data-modern-ui="true"] .ui-search-wrap,
@@ -10154,15 +10164,15 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 
 [data-modern-ui="true"] .smig-item.is-selected {
   border: none;
-  background: var(--accent-primary-soft);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .smig-item.is-selected:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  background: var(--modern-pill-select-hover);
 }
 
 [data-modern-ui="true"] .smig-item.is-selected .smig-item-title {
-  color: var(--modern-active-accent);
+  color: var(--text-primary);
 }
 
 [data-modern-ui="true"] .smig-checkbox {
@@ -10226,11 +10236,11 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 }
 
 [data-modern-ui="true"] .smgr-item.is-checked {
-  background: var(--accent-primary-soft);
+  background: var(--modern-surface-hover);
 }
 
 [data-modern-ui="true"] .smgr-item.is-checked .smgr-item-title {
-  color: var(--modern-active-accent);
+  color: var(--text-primary);
 }
 
 [data-modern-ui="true"] .smgr-prefs-drawer,
