@@ -749,21 +749,9 @@ export function syncHostThemeFallback(
 
   const syncBridgedTypography = (normalizedSnap) => {
     const body = doc?.body || null;
-    const sansFallback = String(
-      normalizedSnap?.vars?.['--font-family'] ||
-        readInlineStyleVar(root, '--font-family') ||
-        readInlineStyleVar(body, '--font-family') ||
-        ''
-    ).trim();
-    const monoFallback = String(
-      normalizedSnap?.vars?.['--editor-font-family'] ||
-        readInlineStyleVar(root, '--editor-font-family') ||
-        readInlineStyleVar(body, '--editor-font-family') ||
-        ''
-    ).trim();
-    for (const [cssVar, hostVar, extraFallback] of [
-      ['--font-sans', '--host-font-sans', sansFallback],
-      ['--font-mono', '--host-font-mono', monoFallback],
+    for (const [cssVar, hostVar, fallbackVar] of [
+      ['--font-sans', '--host-font-sans', '--font-family'],
+      ['--font-mono', '--host-font-mono', '--editor-font-family'],
     ]) {
       const hasNativeInlineFont = Boolean(
         readInlineStyleVar(root, cssVar) || readInlineStyleVar(body, cssVar)
@@ -774,7 +762,9 @@ export function syncHostThemeFallback(
       }
       const bridgedVal =
         String(normalizedSnap?.vars?.[cssVar] || '').trim() ||
-        extraFallback ||
+        String(normalizedSnap?.vars?.[fallbackVar] || '').trim() ||
+        readInlineStyleVar(root, fallbackVar) ||
+        readInlineStyleVar(body, fallbackVar) ||
         String(ssrFallbackFonts?.[cssVar] || '').trim();
       if (bridgedVal) {
         setOrClearStyleVar(root, hostVar, bridgedVal);

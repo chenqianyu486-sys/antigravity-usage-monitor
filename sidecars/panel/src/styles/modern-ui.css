@@ -5,7 +5,7 @@
  * 2. 面板内部子数据块（如版本更新价格表/当前版本、消费矩阵指标格、汇总折线区）保持透明扁平，绝不套叠二层背景卡片；
  * 3. 区分深色与浅色极性 ([data-color-scheme="light" | "dark"])：
  *    - 深色模式采用柔和提亮顶层卡片与轻薄半透雾面滑槽（绝不混入重黑色块）；
- *    - 浅色模式采用微凉白瓷画布 (#f7f9fb) + 纯白悬浮顶层卡片 (#ffffff) + 纯白立体滑块；
+ *    - 浅色模式基于宿主画布变量 (--surface-bg / --text-primary / --border-hairline) 通过 color-mix 衍生画布、保留宿主色相的提亮卡片与滑块，贴合纯白及各类暖色/浅灰宿主主题；
  * 4. 全局分段切换器 (.segmented / .long-pill-nav / .settings-thirdnav-bar) 按内容宽度贴合滑动。
  */
 
@@ -291,6 +291,8 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .status-tag.state-running,
 [data-modern-ui="true"] .status-tag.state-synced,
 [data-modern-ui="true"] .status-tag.state-warn,
+[data-modern-ui="true"] .safety-monitor-panel .status-tag.state-danger,
+[data-modern-ui="true"] .safety-monitor-advice,
 [data-modern-ui="true"] .endpoint-ssh-badge,
 [data-modern-ui="true"] .update-badge-btn,
 [data-modern-ui="true"] .wm-update-btn,
@@ -427,6 +429,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 
 /* --- 3. 实时概览矩阵与任务卡片：顶层独立卡片，面板内子块绝不叠套背景 --- */
 [data-modern-ui="true"] .telemetry-matrix {
+  --matrix-gap: 6px;
   border: none;
   background: transparent;
   gap: 8px 12px;
@@ -434,7 +437,16 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   overflow: visible;
 }
 
-[data-modern-ui="true"] .matrix-cell {
+[data-modern-ui="true"] .matrix-cell,
+[data-modern-ui="true"] .telemetry-matrix > .matrix-cell,
+[data-modern-ui="true"] .telemetry-matrix > .matrix-cell.is-wide-card,
+[data-modern-ui="true"] .telemetry-matrix > .matrix-cell.is-third-card,
+[data-modern-ui="true"] .telemetry-matrix > .matrix-cell.is-narrow-card,
+[data-modern-ui="true"] .telemetry-matrix > .matrix-cell.is-tall-card,
+[data-modern-ui="true"] .telemetry-matrix.is-large-trend > .matrix-cell.is-trend-card,
+[data-modern-ui="true"] .telemetry-matrix.is-large-trend[data-cols="3"] > .matrix-cell.is-trend-card,
+[data-modern-ui="true"] .matrix-cell.is-trend-card,
+[data-modern-ui="true"] .telemetry-matrix.is-large-trend[data-cols="3"] .matrix-cell.is-trend-card {
   border: none;
   background: transparent;
   box-shadow: none;
@@ -443,12 +455,11 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   transition: background-color 160ms var(--ease-modern);
 }
 
-[data-modern-ui="true"] .matrix-cell.is-trend-card {
-  padding: 4px 2px;
-}
-
-[data-modern-ui="true"] .telemetry-matrix.is-large-trend[data-cols="3"] .matrix-cell.is-trend-card {
-  padding: 4px 2px;
+[data-modern-ui="true"] .matrix-ghost-cell {
+  border-radius: var(--radius-xs);
+  background: color-mix(in srgb, var(--modern-surface-subtle) 58%, transparent);
+  box-shadow: none;
+  border: 1px dashed color-mix(in srgb, var(--border-strong) 55%, transparent);
 }
 
 /* 面板内的双栏信息项（如版本更新中的「价格表 / 当前版本」）不套二层背景 */
@@ -495,6 +506,17 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 [data-modern-ui="true"] .live-sub-scroll-host {
   border-top: none;
   padding-top: 6px;
+}
+
+[data-modern-ui="true"] .live-steps-count,
+:host([data-modern-ui="true"]) .live-steps-count {
+  border: none;
+}
+
+[data-modern-ui="true"] .live-steps-list,
+:host([data-modern-ui="true"]) .live-steps-list {
+  background: transparent;
+  border-left-color: color-mix(in srgb, var(--text-primary) 12%, transparent);
 }
 
 [data-modern-ui="true"] .live-sub-scroll-host.is-sub-animating > .scrollbar-rail {
@@ -589,6 +611,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 /* --- 5. 调用记录表格与模型分析区去横线边框且不套内层背景 --- */
 [data-modern-ui="true"] .table-scroll-host {
   border-top: none;
+  padding-top: 0;
   background: transparent;
 }
 
@@ -709,7 +732,17 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   background: var(--modern-pill-select-bg);
 }
 
-[data-modern-ui="true"] .sstep-card,
+[data-modern-ui="true"] .models-analytics-pane {
+  padding-top: 0;
+  gap: var(--space-5);
+}
+
+[data-modern-ui="true"] .sstep-card {
+  border: none;
+  background: transparent;
+  padding: 0 2px;
+}
+
 [data-modern-ui="true"] .smodel-empty {
   border: none;
   background: transparent;
@@ -740,7 +773,7 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   border: none;
   border-radius: var(--radius-xs);
   background: var(--modern-surface-subtle);
-  margin: 4px 2px 2px;
+  margin: 0;
 }
 
 [data-modern-ui="true"] .steps-anomaly-strip {
@@ -795,9 +828,15 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   box-shadow: 0 0 0 1px var(--accent-primary-border);
 }
 
-[data-modern-ui="true"] .structure-preview-canvas .telemetry-matrix.is-metrics-reorderable:not(.is-dragging-matrix) .matrix-cell:hover {
+[data-modern-ui="true"] .structure-preview-canvas .telemetry-matrix.is-metrics-reorderable:not(.is-dragging-matrix):not(.is-resizing-metric) .matrix-cell:hover {
   background: color-mix(in srgb, var(--accent-primary) 10%, var(--modern-surface-subtle));
   box-shadow: inset 0 0 0 1px var(--accent-primary-border);
+}
+
+[data-modern-ui="true"] .matrix-drop-preview {
+  border-radius: var(--radius-xs);
+  border: 1.5px dashed color-mix(in srgb, var(--accent-primary) 58%, transparent);
+  background: color-mix(in srgb, var(--accent-primary) 11%, transparent);
 }
 
 [data-modern-ui="true"] .step-table-preview-host.is-col-reorderable:not(.is-dragging-cols) .steps-data-table th.is-col-reorderable:hover {
@@ -814,8 +853,68 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 }
 
 [data-modern-ui="true"] .slot-add-btn,
-[data-modern-ui="true"] .settings-bridge-relaunch-btn {
+[data-modern-ui="true"] .settings-bridge-relaunch-btn,
+[data-modern-ui="true"] .slot-size-pill,
+[data-modern-ui="true"] .matrix-cell-size-badge {
   border: none;
+}
+
+[data-modern-ui="true"] .slot-size-pill {
+  background: var(--modern-pill-select-bg);
+  transition:
+    color 160ms var(--ease-modern),
+    background-color 160ms var(--ease-modern),
+    transform 140ms var(--ease-modern);
+}
+
+[data-modern-ui="true"] .slot-size-pill:hover {
+  border: none;
+  background: var(--modern-pill-select-hover);
+  color: var(--modern-active-accent);
+}
+
+[data-modern-ui="true"] .slot-size-pill:active {
+  transform: scale(0.95);
+}
+
+[data-modern-ui="true"] .slot-size-pill.is-active {
+  border: none;
+  color: var(--modern-active-accent);
+  background: var(--accent-primary-soft);
+}
+
+[data-modern-ui="true"] .slot-size-pill.is-active:hover {
+  background: color-mix(in srgb, var(--accent-primary) 20%, transparent);
+}
+
+[data-modern-ui="true"] .slot-size-pill[data-badge-tone="third"] {
+  border: none;
+  color: var(--metric-ok);
+  background: var(--metric-ok-soft);
+}
+
+[data-modern-ui="true"] .slot-size-pill[data-badge-tone="third"]:hover {
+  background: color-mix(in srgb, var(--metric-ok) 20%, transparent);
+}
+
+[data-modern-ui="true"] .slot-size-pill[data-badge-tone="narrow"] {
+  border: none;
+  color: var(--metric-info);
+  background: var(--metric-info-soft);
+}
+
+[data-modern-ui="true"] .slot-size-pill[data-badge-tone="narrow"]:hover {
+  background: color-mix(in srgb, var(--metric-info) 20%, transparent);
+}
+
+[data-modern-ui="true"] .slot-size-pill[data-badge-tone="tall"] {
+  border: none;
+  color: var(--metric-speed);
+  background: var(--metric-speed-soft);
+}
+
+[data-modern-ui="true"] .slot-size-pill[data-badge-tone="tall"]:hover {
+  background: color-mix(in srgb, var(--metric-speed) 20%, transparent);
 }
 
 [data-modern-ui="true"] .ctx-risk-mask,
@@ -994,6 +1093,27 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
   color: var(--text-primary);
 }
 
+[data-modern-ui="true"] .smgr-title-size {
+  border: none;
+  background: var(--modern-surface-subtle);
+}
+
+[data-modern-ui="true"] .smgr-title-size.is-filtered,
+[data-modern-ui="true"] .smgr-selected-size {
+  border: none;
+  background: var(--accent-primary-soft);
+}
+
+[data-modern-ui="true"] .smgr-badge.smgr-size-badge {
+  border: none;
+  background: var(--modern-surface-subtle);
+}
+
+[data-modern-ui="true"] .smgr-badge.smgr-size-badge.is-large {
+  border: none;
+  background: var(--metric-warn-soft);
+}
+
 [data-modern-ui="true"] .smgr-prefs-drawer,
 [data-modern-ui="true"] .smgr-guard-notice,
 [data-modern-ui="true"] .smgr-result,
@@ -1160,6 +1280,11 @@ html[data-standalone="true"][data-modern-ui="true"] .app-shell {
 :host([data-modern-ui="true"]) .wm-multi-header {
   border: none;
   padding-bottom: 6px;
+}
+
+[data-modern-ui="true"].wm-multi-panel.is-empty .wm-multi-header,
+:host([data-modern-ui="true"]) .wm-multi-panel.is-empty .wm-multi-header {
+  padding-bottom: 4px;
 }
 
 [data-modern-ui="true"].wm-multi-panel .live-task-card + .live-task-card,
